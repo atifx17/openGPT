@@ -116,10 +116,16 @@ Model: `Thread` (see `Backend/models/Thread.js`)
 
 ---
 
-## License
+## 🧑‍💻 Author
 
-MIT — change as needed.
+**[MD Atif Alam](https://www.linkedin.com/in/atifx17/)**  
+Full Stack Developer | MERN | AI Integration Enthusiast  
+[LinkedIn](https://www.linkedin.com/in/atifx17/) • [GitHub](https://github.com/atifx17)
 
----
+## 💡 Future Enhancements
 
-If you want, I can: (1) add badges, (2) include example screenshots, or (3) add a deployment guide — tell me which.
+🧠 Voice-chat
+
+☁️ Cloud sync with MongoDB
+
+🔒 User login/authentication
